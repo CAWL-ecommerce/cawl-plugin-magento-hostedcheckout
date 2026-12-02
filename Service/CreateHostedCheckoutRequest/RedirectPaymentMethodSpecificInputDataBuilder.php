@@ -74,7 +74,8 @@ class RedirectPaymentMethodSpecificInputDataBuilder
             $paymentProductId === PaymentProductsDetailsInterface::MEALVOUCHERS_PRODUCT_ID ||
             $paymentProductId === PaymentProductsDetailsInterface::PLEDG_PRODUCT_ID ||
             $paymentProductId === PaymentProductsDetailsInterface::ILLICADO_PRODUCT_ID ||
-            $paymentProductId === PaymentProductsDetailsInterface::LINXO_CONNECT_PRODUCT_ID)
+            $paymentProductId === PaymentProductsDetailsInterface::LINXO_CONNECT_PRODUCT_ID ||
+            $paymentProductId === PaymentProductsDetailsInterface::IN3_PRODUCT_ID)
         ) {
             $redirectPaymentMethodSpecificInput->setRequiresApproval(false);
         } else {
