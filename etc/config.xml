@@ -42,6 +42,7 @@
                 <session_timeout></session_timeout>
                 <bank_transfer_mode>1</bank_transfer_mode>
                 <show_result_page>1</show_result_page>
+                <cvco_adjustable_amount>1</cvco_adjustable_amount>
             </worldline_hosted_checkout>
             <worldline_hosted_checkout_vault>
                 <model>Cawl\HostedCheckout\Model\Method\Vault\HCVault\Virtual</model>

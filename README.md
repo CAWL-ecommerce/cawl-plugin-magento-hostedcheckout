@@ -13,6 +13,13 @@ This solution is also included into:
 
 ### Change log:
 
+### 1.1.51
+- Added: BLIK payment method
+- Changed: Update the Chèque Vacances Connect payment method and its management
+- Changed: Add split between Oney 3x4x and Oney3x & Oney4x
+- Changed: Rebrand module labels and descriptions
+- Fixed: Update FR translations
+
 ### 1.1.50
 - Added: MB Way payment method
 - Added: in3 payment method
